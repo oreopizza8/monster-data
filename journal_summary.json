@@ -1,45 +1,45 @@
 {
-  "total": 43990,
-  "days": 131,
+  "total": 44375,
+  "days": 132,
   "first_date": "2026-06-04",
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-11",
   "by_case": {
-    "A": 29291,
-    "B": 14699
+    "A": 29590,
+    "B": 14785
   },
   "by_tf": {
-    "D": 40188,
-    "M": 169,
-    "W": 3633
+    "D": 40560,
+    "M": 171,
+    "W": 3644
   },
   "by_state": {
-    "1": 32504,
+    "1": 32889,
     "2": 6029,
     "3": 5103,
     "4": 244,
     "5": 110
   },
   "by_market": {
-    "kr": 13846,
-    "us": 30144
+    "kr": 14068,
+    "us": 30307
   },
   "by_tags": {
-    "": 29291,
-    "FAIL_STRONG": 10041,
-    "FAIL_WEAK": 4658
+    "": 29590,
+    "FAIL_STRONG": 10100,
+    "FAIL_WEAK": 4685
   },
   "recent": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
-      "code": "199150",
-      "name": "데이터스트림즈",
+      "code": "199290",
+      "name": "바이오프로테크",
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 5.88,
+      "age": 0,
+      "breakout_pct": 12.0,
       "ret_5d": null,
       "ret_20d": null,
       "ret_60d": null,
@@ -47,7 +47,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "244880",
@@ -55,8 +55,8 @@
       "primary_case": "B",
       "tags": "FAIL_STRONG",
       "primary_tf": "D",
-      "age": 1,
-      "breakout_pct": 5.32,
+      "age": 0,
+      "breakout_pct": 4.29,
       "ret_5d": null,
       "ret_20d": null,
       "ret_60d": null,
@@ -64,7 +64,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "217320",
@@ -73,7 +73,7 @@
       "tags": "FAIL_WEAK",
       "primary_tf": "D",
       "age": 1,
-      "breakout_pct": 11.11,
+      "breakout_pct": 15.0,
       "ret_5d": null,
       "ret_20d": null,
       "ret_60d": null,
@@ -81,7 +81,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "424760",
@@ -89,7 +89,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 4,
       "breakout_pct": 12.25,
       "ret_5d": null,
       "ret_20d": null,
@@ -98,7 +98,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "076340",
@@ -106,7 +106,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 4,
       "breakout_pct": 6.63,
       "ret_5d": null,
       "ret_20d": null,
@@ -115,16 +115,16 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
-      "code": "001810",
-      "name": "무림SP",
+      "code": "207490",
+      "name": "에이펙스인텍",
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 1.26,
+      "age": 1,
+      "breakout_pct": 2.89,
       "ret_5d": null,
       "ret_20d": null,
       "ret_60d": null,
@@ -132,7 +132,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "057030",
@@ -140,7 +140,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 2,
       "breakout_pct": 3.85,
       "ret_5d": null,
       "ret_20d": null,
@@ -149,7 +149,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "093380",
@@ -157,7 +157,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 4,
       "breakout_pct": 4.15,
       "ret_5d": null,
       "ret_20d": null,
@@ -166,24 +166,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
-      "market": "kr",
-      "state": 1,
-      "code": "016670",
-      "name": "디모아",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 3.81,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "060540",
@@ -191,7 +174,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 2,
       "breakout_pct": 0.63,
       "ret_5d": null,
       "ret_20d": null,
@@ -200,7 +183,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "075130",
@@ -208,7 +191,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 4,
       "breakout_pct": 2.11,
       "ret_5d": null,
       "ret_20d": null,
@@ -217,7 +200,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "200780",
@@ -225,7 +208,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 2,
       "breakout_pct": 5.07,
       "ret_5d": null,
       "ret_20d": null,
@@ -234,7 +217,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "475460",
@@ -242,7 +225,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 2,
       "breakout_pct": 2.8,
       "ret_5d": null,
       "ret_20d": null,
@@ -251,7 +234,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "101240",
@@ -259,7 +242,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 1,
+      "age": 3,
       "breakout_pct": 0.51,
       "ret_5d": null,
       "ret_20d": null,
@@ -268,7 +251,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "kr",
       "state": 1,
       "code": "237820",
@@ -276,7 +259,7 @@
       "primary_case": "B",
       "tags": "FAIL_STRONG",
       "primary_tf": "D",
-      "age": 1,
+      "age": 3,
       "breakout_pct": 2.43,
       "ret_5d": null,
       "ret_20d": null,
@@ -285,7 +268,24 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
+      "market": "kr",
+      "state": 1,
+      "code": "160550",
+      "name": "NEW",
+      "primary_case": "A",
+      "tags": "",
+      "primary_tf": "D",
+      "age": 3,
+      "breakout_pct": 5.51,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "ZM",
@@ -302,7 +302,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "ZD",
@@ -319,7 +319,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "YUM",
@@ -336,7 +336,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "XYL",
@@ -353,7 +353,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "WELL",
@@ -370,7 +370,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "WDFC",
@@ -387,7 +387,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "VZ",
@@ -404,7 +404,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "VRSK",
@@ -421,7 +421,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "VRNS",
@@ -438,7 +438,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "VOD",
@@ -455,7 +455,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "VIR",
@@ -472,7 +472,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "VCEL",
@@ -489,7 +489,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "USLM",
@@ -506,7 +506,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "UPS",
@@ -523,7 +523,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "market": "us",
       "state": 1,
       "code": "ULTA",
