@@ -1,36 +1,36 @@
 {
-  "total": 46257,
-  "days": 139,
+  "total": 46662,
+  "days": 140,
   "first_date": "2026-06-04",
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-23",
   "by_case": {
-    "A": 31001,
-    "B": 15256
+    "A": 31308,
+    "B": 15354
   },
   "by_tf": {
-    "D": 42359,
-    "M": 184,
-    "W": 3714
+    "D": 42754,
+    "M": 186,
+    "W": 3722
   },
   "by_state": {
-    "1": 34771,
+    "1": 35176,
     "2": 6029,
     "3": 5103,
     "4": 244,
     "5": 110
   },
   "by_market": {
-    "kr": 15113,
-    "us": 31144
+    "kr": 15337,
+    "us": 31325
   },
   "by_tags": {
-    "": 31001,
-    "FAIL_STRONG": 10467,
-    "FAIL_WEAK": 4789
+    "": 31308,
+    "FAIL_STRONG": 10544,
+    "FAIL_WEAK": 4810
   },
   "recent": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "199290",
@@ -47,7 +47,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "103230",
@@ -55,7 +55,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.4,
       "ret_5d": null,
       "ret_20d": null,
@@ -64,7 +64,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "208850",
@@ -72,7 +72,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.09,
       "ret_5d": null,
       "ret_20d": null,
@@ -81,7 +81,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "024940",
@@ -89,7 +89,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.16,
       "ret_5d": null,
       "ret_20d": null,
@@ -98,7 +98,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "080470",
@@ -106,7 +106,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.6,
       "ret_5d": null,
       "ret_20d": null,
@@ -115,7 +115,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "052960",
@@ -123,7 +123,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.44,
       "ret_5d": null,
       "ret_20d": null,
@@ -132,7 +132,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "101400",
@@ -140,7 +140,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 5.88,
       "ret_5d": null,
       "ret_20d": null,
@@ -149,7 +149,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "154040",
@@ -157,7 +157,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.92,
       "ret_5d": null,
       "ret_20d": null,
@@ -166,58 +166,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
-      "market": "kr",
-      "state": 1,
-      "code": "048470",
-      "name": "대동스틸",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 0.64,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-22",
-      "market": "kr",
-      "state": 1,
-      "code": "076340",
-      "name": "지에이이노더스",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 2.39,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-22",
-      "market": "kr",
-      "state": 1,
-      "code": "098660",
-      "name": "에스티오",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 2.97,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "114630",
@@ -225,7 +174,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.83,
       "ret_5d": null,
       "ret_20d": null,
@@ -234,7 +183,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "318010",
@@ -242,7 +191,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 3.34,
       "ret_5d": null,
       "ret_20d": null,
@@ -251,24 +200,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
-      "market": "kr",
-      "state": 1,
-      "code": "006570",
-      "name": "대림통상",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 4,
-      "breakout_pct": 1.22,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "kr",
       "state": 1,
       "code": "049120",
@@ -276,7 +208,7 @@
       "primary_case": "A",
       "tags": "",
       "primary_tf": "D",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.9,
       "ret_5d": null,
       "ret_20d": null,
@@ -285,7 +217,75 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "market": "kr",
+      "state": 1,
+      "code": "036420",
+      "name": "콘텐트리중앙",
+      "primary_case": "A",
+      "tags": "",
+      "primary_tf": "D",
+      "age": 4,
+      "breakout_pct": 2.19,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-23",
+      "market": "kr",
+      "state": 1,
+      "code": "290120",
+      "name": "DH오토리드",
+      "primary_case": "A",
+      "tags": "",
+      "primary_tf": "D",
+      "age": 4,
+      "breakout_pct": 0.97,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-23",
+      "market": "kr",
+      "state": 1,
+      "code": "016920",
+      "name": "카스",
+      "primary_case": "A",
+      "tags": "",
+      "primary_tf": "D",
+      "age": 2,
+      "breakout_pct": 2.51,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-23",
+      "market": "kr",
+      "state": 1,
+      "code": "080520",
+      "name": "오디텍",
+      "primary_case": "A",
+      "tags": "",
+      "primary_tf": "D",
+      "age": 2,
+      "breakout_pct": 1.85,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "ZBRA",
@@ -302,7 +302,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "XOM",
@@ -319,7 +319,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "XENE",
@@ -336,7 +336,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "WST",
@@ -353,7 +353,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "WSE",
@@ -370,7 +370,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "WMB",
@@ -387,7 +387,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "WFC",
@@ -404,7 +404,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "WERN",
@@ -421,7 +421,24 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "market": "us",
+      "state": 1,
+      "code": "WELL",
+      "name": "Welltower",
+      "primary_case": "B",
+      "tags": "FAIL_WEAK",
+      "primary_tf": "D",
+      "age": 0,
+      "breakout_pct": 1.15,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "WAY",
@@ -438,7 +455,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "VZ",
@@ -455,7 +472,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "VSNT",
@@ -472,7 +489,24 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "market": "us",
+      "state": 1,
+      "code": "VRSN",
+      "name": "Verisign",
+      "primary_case": "A",
+      "tags": "",
+      "primary_tf": "D",
+      "age": 0,
+      "breakout_pct": 0.94,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
+      "ret_120d": null,
+      "ret_250d": null
+    },
+    {
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "VOD",
@@ -489,24 +523,7 @@
       "ret_250d": null
     },
     {
-      "date": "2026-12-22",
-      "market": "us",
-      "state": 1,
-      "code": "VNOM",
-      "name": "Viper Energy Inc",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 0,
-      "breakout_pct": 0.71,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "market": "us",
       "state": 1,
       "code": "URI",
@@ -516,23 +533,6 @@
       "primary_tf": "D",
       "age": 2,
       "breakout_pct": 1.9,
-      "ret_5d": null,
-      "ret_20d": null,
-      "ret_60d": null,
-      "ret_120d": null,
-      "ret_250d": null
-    },
-    {
-      "date": "2026-12-22",
-      "market": "us",
-      "state": 1,
-      "code": "UPS",
-      "name": "United Parcel Service",
-      "primary_case": "A",
-      "tags": "",
-      "primary_tf": "D",
-      "age": 0,
-      "breakout_pct": 0.56,
       "ret_5d": null,
       "ret_20d": null,
       "ret_60d": null,
