@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "kr": [
     {
       "code": "207940",
@@ -7,10 +7,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.2,
       "event_date": "2026-12-23",
       "consolidation_len": 5
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 1.15,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "000270",
@@ -18,21 +29,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 4.1,
       "event_date": "2026-12-21",
       "consolidation_len": 6
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.39,
-      "event_date": "2026-12-18",
-      "consolidation_len": 7
     },
     {
       "code": "010130",
@@ -40,7 +40,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 5.63,
       "event_date": "2026-12-23",
       "consolidation_len": 6
@@ -51,7 +51,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.08,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -62,20 +62,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.02,
       "event_date": "2026-12-23",
-      "consolidation_len": 5
-    },
-    {
-      "code": "307950",
-      "name": "현대오토에버",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 0,
-      "breakout_pct": 0.71,
-      "event_date": "2026-12-24",
       "consolidation_len": 5
     },
     {
@@ -84,9 +73,20 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 3.16,
       "event_date": "2026-12-21",
+      "consolidation_len": 5
+    },
+    {
+      "code": "307950",
+      "name": "현대오토에버",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 1,
+      "breakout_pct": 0.71,
+      "event_date": "2026-12-24",
       "consolidation_len": 5
     },
     {
@@ -95,10 +95,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.18,
       "event_date": "2026-12-23",
       "consolidation_len": 5
+    },
+    {
+      "code": "0126Z0",
+      "name": "삼성에피스홀딩스",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 3,
+      "breakout_pct": 1.37,
+      "event_date": "2026-12-22",
+      "consolidation_len": 11
     },
     {
       "code": "047810",
@@ -106,7 +117,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 5.13,
       "event_date": "2026-12-22",
       "consolidation_len": 5
@@ -117,21 +128,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.69,
       "event_date": "2026-12-23",
       "consolidation_len": 5
-    },
-    {
-      "code": "0126Z0",
-      "name": "삼성에피스홀딩스",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 2,
-      "breakout_pct": 1.37,
-      "event_date": "2026-12-22",
-      "consolidation_len": 11
     },
     {
       "code": "064400",
@@ -139,7 +139,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.65,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -150,10 +150,21 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.56,
       "event_date": "2026-12-23",
       "consolidation_len": 5
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 0,
+      "breakout_pct": 3.8,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "004020",
@@ -161,7 +172,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.47,
       "event_date": "2026-12-22",
       "consolidation_len": 6
@@ -172,21 +183,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.43,
       "event_date": "2026-12-21",
       "consolidation_len": 6
     },
     {
-      "code": "028300",
-      "name": "HLB",
+      "code": "011780",
+      "name": "금호석유화학",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 0.72,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "age": 0,
+      "breakout_pct": 4.24,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "004800",
@@ -194,20 +205,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.88,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "001720",
-      "name": "신영증권",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.8,
-      "event_date": "2026-12-23",
       "consolidation_len": 5
     },
     {
@@ -216,8 +216,30 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.73,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
+    },
+    {
+      "code": "004370",
+      "name": "농심",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.98,
+      "event_date": "2026-12-28",
+      "consolidation_len": 9
+    },
+    {
+      "code": "001720",
+      "name": "신영증권",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.8,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
@@ -227,7 +249,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.16,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -238,7 +260,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.69,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -249,7 +271,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.17,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -260,10 +282,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.88,
       "event_date": "2026-12-23",
       "consolidation_len": 8
+    },
+    {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 22.53,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
     },
     {
       "code": "000120",
@@ -271,7 +304,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 3.46,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -282,7 +315,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.54,
       "event_date": "2026-12-23",
       "consolidation_len": 7
@@ -293,21 +326,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 4.6,
       "event_date": "2026-12-21",
       "consolidation_len": 7
-    },
-    {
-      "code": "229640",
-      "name": "LS에코에너지",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 22.53,
-      "event_date": "2026-12-23",
-      "consolidation_len": 5
     },
     {
       "code": "001120",
@@ -315,7 +337,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.64,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -326,7 +348,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.07,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -337,7 +359,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.54,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -348,7 +370,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.33,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -359,7 +381,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.05,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -370,7 +392,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.81,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -381,7 +403,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 3.9,
       "event_date": "2026-12-22",
       "consolidation_len": 7
@@ -392,7 +414,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.95,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -403,21 +425,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.93,
       "event_date": "2026-12-23",
       "consolidation_len": 7
-    },
-    {
-      "code": "038500",
-      "name": "삼표시멘트",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 19.67,
-      "event_date": "2026-12-23",
-      "consolidation_len": 8
     },
     {
       "code": "000640",
@@ -425,10 +436,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.99,
       "event_date": "2026-12-23",
       "consolidation_len": 6
+    },
+    {
+      "code": "038500",
+      "name": "삼표시멘트",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 19.67,
+      "event_date": "2026-12-23",
+      "consolidation_len": 8
     },
     {
       "code": "005180",
@@ -436,20 +458,20 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.44,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
     {
-      "code": "017960",
-      "name": "한국카본",
+      "code": "090460",
+      "name": "비에이치",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 5.14,
-      "event_date": "2026-12-18",
+      "age": 1,
+      "breakout_pct": 15.48,
+      "event_date": "2026-12-24",
       "consolidation_len": 5
     },
     {
@@ -458,20 +480,20 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.7,
       "event_date": "2026-12-23",
       "consolidation_len": 20
     },
     {
-      "code": "090460",
-      "name": "비에이치",
-      "primary_case": "A",
+      "code": "094800",
+      "name": "맵스리얼티",
+      "primary_case": "B",
       "primary_tf": "D",
-      "tags": "",
+      "tags": "FAIL_WEAK",
       "age": 0,
-      "breakout_pct": 15.48,
-      "event_date": "2026-12-24",
+      "breakout_pct": 0.69,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
     },
     {
@@ -480,21 +502,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.91,
       "event_date": "2026-12-24",
       "consolidation_len": 13
-    },
-    {
-      "code": "094800",
-      "name": "맵스리얼티",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_WEAK",
-      "age": 3,
-      "breakout_pct": 0.57,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
     },
     {
       "code": "064960",
@@ -502,7 +513,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.95,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -513,7 +524,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.8,
       "event_date": "2026-12-21",
       "consolidation_len": 9
@@ -524,19 +535,8 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.74,
-      "event_date": "2026-12-23",
-      "consolidation_len": 5
-    },
-    {
-      "code": "001680",
-      "name": "대상",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 2.5,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
@@ -546,10 +546,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.14,
       "event_date": "2026-12-23",
       "consolidation_len": 7
+    },
+    {
+      "code": "001680",
+      "name": "대상",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 2.5,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
     },
     {
       "code": "0220W0",
@@ -557,21 +568,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.91,
       "event_date": "2026-12-23",
       "consolidation_len": 5
-    },
-    {
-      "code": "001270",
-      "name": "부국증권",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 1.44,
-      "event_date": "2026-12-22",
-      "consolidation_len": 6
     },
     {
       "code": "248070",
@@ -579,7 +579,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 5.63,
       "event_date": "2026-12-21",
       "consolidation_len": 8
@@ -590,21 +590,54 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.93,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
     {
-      "code": "340570",
-      "name": "티앤엘",
-      "primary_case": "B",
+      "code": "001270",
+      "name": "부국증권",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_WEAK",
-      "age": 4,
-      "breakout_pct": 0.65,
-      "event_date": "2026-12-18",
-      "consolidation_len": 10
+      "tags": "",
+      "age": 3,
+      "breakout_pct": 1.44,
+      "event_date": "2026-12-22",
+      "consolidation_len": 6
+    },
+    {
+      "code": "004700",
+      "name": "조광피혁",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 0.72,
+      "event_date": "2026-12-23",
+      "consolidation_len": 8
+    },
+    {
+      "code": "145990",
+      "name": "삼양사",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 3,
+      "breakout_pct": 0.56,
+      "event_date": "2026-12-22",
+      "consolidation_len": 8
+    },
+    {
+      "code": "377740",
+      "name": "바이오노트",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.33,
+      "event_date": "2026-12-23",
+      "consolidation_len": 12
     },
     {
       "code": "072710",
@@ -612,7 +645,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 3.85,
       "event_date": "2026-12-22",
       "consolidation_len": 10
@@ -623,54 +656,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.96,
       "event_date": "2026-12-23",
       "consolidation_len": 8
-    },
-    {
-      "code": "145990",
-      "name": "삼양사",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 0.56,
-      "event_date": "2026-12-22",
-      "consolidation_len": 8
-    },
-    {
-      "code": "004700",
-      "name": "조광피혁",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 0.72,
-      "event_date": "2026-12-23",
-      "consolidation_len": 8
-    },
-    {
-      "code": "377740",
-      "name": "바이오노트",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.33,
-      "event_date": "2026-12-23",
-      "consolidation_len": 12
-    },
-    {
-      "code": "015750",
-      "name": "성우하이텍",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 0.87,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
     },
     {
       "code": "002240",
@@ -678,21 +667,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.2,
       "event_date": "2026-12-23",
       "consolidation_len": 7
     },
     {
-      "code": "029530",
-      "name": "신도리코",
-      "primary_case": "B",
+      "code": "015750",
+      "name": "성우하이텍",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 2,
-      "breakout_pct": 0.65,
-      "event_date": "2026-12-22",
-      "consolidation_len": 7
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 0.87,
+      "event_date": "2026-12-21",
+      "consolidation_len": 5
     },
     {
       "code": "214430",
@@ -700,10 +689,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.25,
       "event_date": "2026-12-22",
       "consolidation_len": 5
+    },
+    {
+      "code": "029530",
+      "name": "신도리코",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 3,
+      "breakout_pct": 0.65,
+      "event_date": "2026-12-22",
+      "consolidation_len": 7
     },
     {
       "code": "073490",
@@ -711,19 +711,8 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 4.2,
-      "event_date": "2026-12-21",
-      "consolidation_len": 6
-    },
-    {
-      "code": "108320",
-      "name": "LX세미콘",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 0.63,
       "event_date": "2026-12-21",
       "consolidation_len": 6
     },
@@ -733,10 +722,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.54,
       "event_date": "2026-12-23",
       "consolidation_len": 7
+    },
+    {
+      "code": "108320",
+      "name": "LX세미콘",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 0.63,
+      "event_date": "2026-12-21",
+      "consolidation_len": 6
     },
     {
       "code": "014830",
@@ -744,7 +744,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.64,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -755,10 +755,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.55,
       "event_date": "2026-12-23",
       "consolidation_len": 5
+    },
+    {
+      "code": "003280",
+      "name": "흥아해운",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 2.03,
+      "event_date": "2026-12-28",
+      "consolidation_len": 9
     },
     {
       "code": "015360",
@@ -766,7 +777,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.2,
       "event_date": "2026-12-22",
       "consolidation_len": 7
@@ -777,7 +788,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 3.01,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -788,7 +799,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.93,
       "event_date": "2026-12-22",
       "consolidation_len": 13
@@ -799,7 +810,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.6,
       "event_date": "2026-12-22",
       "consolidation_len": 7
@@ -810,7 +821,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 3.55,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -821,7 +832,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.98,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -832,10 +843,21 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.64,
       "event_date": "2026-12-23",
       "consolidation_len": 6
+    },
+    {
+      "code": "044820",
+      "name": "코스맥스비티아이",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 2,
+      "breakout_pct": 8.95,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
     },
     {
       "code": "183190",
@@ -843,7 +865,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.19,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -854,21 +876,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.38,
       "event_date": "2026-12-23",
       "consolidation_len": 7
-    },
-    {
-      "code": "007690",
-      "name": "국도화학",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 0,
-      "breakout_pct": 0.81,
-      "event_date": "2026-12-24",
-      "consolidation_len": 11
     },
     {
       "code": "126720",
@@ -876,21 +887,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.0,
       "event_date": "2026-12-23",
       "consolidation_len": 15
-    },
-    {
-      "code": "044820",
-      "name": "코스맥스비티아이",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 1,
-      "breakout_pct": 8.95,
-      "event_date": "2026-12-23",
-      "consolidation_len": 5
     },
     {
       "code": "134380",
@@ -898,21 +898,21 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.79,
       "event_date": "2026-12-24",
       "consolidation_len": 17
     },
     {
-      "code": "000430",
-      "name": "대원강업",
-      "primary_case": "B",
+      "code": "007690",
+      "name": "국도화학",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_STRONG",
+      "tags": "",
       "age": 1,
-      "breakout_pct": 2.15,
-      "event_date": "2026-12-23",
-      "consolidation_len": 5
+      "breakout_pct": 0.81,
+      "event_date": "2026-12-24",
+      "consolidation_len": 11
     },
     {
       "code": "215600",
@@ -920,10 +920,32 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.56,
       "event_date": "2026-12-21",
       "consolidation_len": 5
+    },
+    {
+      "code": "000430",
+      "name": "대원강업",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 2,
+      "breakout_pct": 2.15,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
+    },
+    {
+      "code": "038290",
+      "name": "마크로젠",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 0,
+      "breakout_pct": 3.85,
+      "event_date": "2026-12-28",
+      "consolidation_len": 13
     },
     {
       "code": "005710",
@@ -931,7 +953,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.57,
       "event_date": "2026-12-22",
       "consolidation_len": 5
@@ -942,32 +964,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.43,
       "event_date": "2026-12-22",
       "consolidation_len": 18
-    },
-    {
-      "code": "051500",
-      "name": "CJ프레시웨이",
-      "primary_case": "A",
-      "primary_tf": "W",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 4.06,
-      "event_date": "2026-12-11",
-      "consolidation_len": 4
-    },
-    {
-      "code": "100120",
-      "name": "뷰웍스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 0.7,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
     },
     {
       "code": "002310",
@@ -975,32 +975,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.78,
       "event_date": "2026-12-21",
       "consolidation_len": 6
     },
     {
-      "code": "441270",
-      "name": "파인엠텍",
+      "code": "100120",
+      "name": "뷰웍스",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 4,
-      "breakout_pct": 2.74,
-      "event_date": "2026-12-18",
+      "breakout_pct": 0.7,
+      "event_date": "2026-12-21",
       "consolidation_len": 5
-    },
-    {
-      "code": "424870",
-      "name": "이뮨온시아",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 4.67,
-      "event_date": "2026-12-18",
-      "consolidation_len": 7
     },
     {
       "code": "058430",
@@ -1008,7 +997,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.74,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -1019,21 +1008,10 @@
       "primary_case": "B",
       "primary_tf": "W",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.94,
       "event_date": "2026-12-25",
       "consolidation_len": 4
-    },
-    {
-      "code": "000050",
-      "name": "경방",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 3.04,
-      "event_date": "2026-12-23",
-      "consolidation_len": 11
     },
     {
       "code": "001390",
@@ -1041,21 +1019,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.59,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
     {
-      "code": "092460",
-      "name": "한라IMS",
-      "primary_case": "B",
+      "code": "000050",
+      "name": "경방",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 0.92,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 3.04,
+      "event_date": "2026-12-23",
+      "consolidation_len": 11
     },
     {
       "code": "472850",
@@ -1063,10 +1041,43 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 3.25,
       "event_date": "2026-12-22",
       "consolidation_len": 6
+    },
+    {
+      "code": "004560",
+      "name": "현대비앤지스틸",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 3,
+      "breakout_pct": 1.42,
+      "event_date": "2026-12-22",
+      "consolidation_len": 6
+    },
+    {
+      "code": "054920",
+      "name": "한컴위드",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 3,
+      "breakout_pct": 2.11,
+      "event_date": "2026-12-22",
+      "consolidation_len": 7
+    },
+    {
+      "code": "487570",
+      "name": "HS효성",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 2,
+      "breakout_pct": 2.39,
+      "event_date": "2026-12-23",
+      "consolidation_len": 19
     },
     {
       "code": "003070",
@@ -1074,7 +1085,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.91,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -1085,21 +1096,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.2,
       "event_date": "2026-12-21",
       "consolidation_len": 5
-    },
-    {
-      "code": "487570",
-      "name": "HS효성",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 1,
-      "breakout_pct": 2.39,
-      "event_date": "2026-12-23",
-      "consolidation_len": 19
     },
     {
       "code": "016580",
@@ -1107,153 +1107,10 @@
       "primary_case": "B",
       "primary_tf": "W",
       "tags": "FAIL_STRONG",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.43,
       "event_date": "2026-12-25",
       "consolidation_len": 4
-    },
-    {
-      "code": "038290",
-      "name": "마크로젠",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 3,
-      "breakout_pct": 23.31,
-      "event_date": "2026-12-21",
-      "consolidation_len": 13
-    },
-    {
-      "code": "036190",
-      "name": "금화피에스시",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 2.06,
-      "event_date": "2026-12-23",
-      "consolidation_len": 11
-    },
-    {
-      "code": "007160",
-      "name": "사조산업",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 2.2,
-      "event_date": "2026-12-23",
-      "consolidation_len": 6
-    },
-    {
-      "code": "098070",
-      "name": "한텍",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.33,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
-    },
-    {
-      "code": "339770",
-      "name": "교촌에프앤비",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.1,
-      "event_date": "2026-12-23",
-      "consolidation_len": 10
-    },
-    {
-      "code": "036890",
-      "name": "진성티이씨",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 0.8,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
-    },
-    {
-      "code": "054920",
-      "name": "한컴위드",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 2,
-      "breakout_pct": 2.11,
-      "event_date": "2026-12-22",
-      "consolidation_len": 7
-    },
-    {
-      "code": "003610",
-      "name": "방림",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 0.98,
-      "event_date": "2026-12-22",
-      "consolidation_len": 9
-    },
-    {
-      "code": "243070",
-      "name": "휴온스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.76,
-      "event_date": "2026-12-23",
-      "consolidation_len": 11
-    },
-    {
-      "code": "013120",
-      "name": "동원개발",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.65,
-      "event_date": "2026-12-23",
-      "consolidation_len": 10
-    },
-    {
-      "code": "053210",
-      "name": "스카이라이프",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 0.75,
-      "event_date": "2026-12-21",
-      "consolidation_len": 16
-    },
-    {
-      "code": "064820",
-      "name": "케이프",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.33,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
-    },
-    {
-      "code": "000680",
-      "name": "LS네트웍스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 5.49,
-      "event_date": "2026-12-23",
-      "consolidation_len": 8
     },
     {
       "code": "114190",
@@ -1261,43 +1118,120 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 13.76,
       "event_date": "2026-12-23",
       "consolidation_len": 10
     },
     {
-      "code": "001130",
-      "name": "대한제분",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.03,
-      "event_date": "2026-12-23",
-      "consolidation_len": 6
-    },
-    {
-      "code": "004560",
-      "name": "현대비앤지스틸",
+      "code": "036190",
+      "name": "금화피에스시",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 2,
-      "breakout_pct": 1.42,
-      "event_date": "2026-12-22",
-      "consolidation_len": 6
+      "breakout_pct": 2.06,
+      "event_date": "2026-12-23",
+      "consolidation_len": 11
     },
     {
-      "code": "004980",
-      "name": "성신양회",
+      "code": "339770",
+      "name": "교촌에프앤비",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
-      "breakout_pct": 1.63,
+      "age": 2,
+      "breakout_pct": 1.1,
       "event_date": "2026-12-23",
+      "consolidation_len": 10
+    },
+    {
+      "code": "003610",
+      "name": "방림",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 3,
+      "breakout_pct": 0.98,
+      "event_date": "2026-12-22",
       "consolidation_len": 9
+    },
+    {
+      "code": "007160",
+      "name": "사조산업",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 2.2,
+      "event_date": "2026-12-23",
+      "consolidation_len": 6
+    },
+    {
+      "code": "036890",
+      "name": "진성티이씨",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 0.8,
+      "event_date": "2026-12-21",
+      "consolidation_len": 5
+    },
+    {
+      "code": "243070",
+      "name": "휴온스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.76,
+      "event_date": "2026-12-23",
+      "consolidation_len": 11
+    },
+    {
+      "code": "036560",
+      "name": "KZ정밀",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.89,
+      "event_date": "2026-12-28",
+      "consolidation_len": 13
+    },
+    {
+      "code": "000680",
+      "name": "LS네트웍스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 5.49,
+      "event_date": "2026-12-23",
+      "consolidation_len": 8
+    },
+    {
+      "code": "053210",
+      "name": "스카이라이프",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 0.75,
+      "event_date": "2026-12-21",
+      "consolidation_len": 16
+    },
+    {
+      "code": "013120",
+      "name": "동원개발",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.65,
+      "event_date": "2026-12-23",
+      "consolidation_len": 10
     },
     {
       "code": "041520",
@@ -1306,9 +1240,20 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 0.54,
-      "event_date": "2026-12-24",
-      "consolidation_len": 6
+      "breakout_pct": 2.08,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
+    },
+    {
+      "code": "170790",
+      "name": "파이오링크",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 0,
+      "breakout_pct": 9.32,
+      "event_date": "2026-12-28",
+      "consolidation_len": 10
     },
     {
       "code": "003220",
@@ -1316,32 +1261,32 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 3.49,
       "event_date": "2026-12-23",
       "consolidation_len": 8
     },
     {
-      "code": "256840",
-      "name": "한국비엔씨",
+      "code": "001130",
+      "name": "대한제분",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 1.74,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "age": 2,
+      "breakout_pct": 1.03,
+      "event_date": "2026-12-23",
+      "consolidation_len": 6
     },
     {
-      "code": "002150",
-      "name": "도화엔지니어링",
-      "primary_case": "B",
+      "code": "004980",
+      "name": "성신양회",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_WEAK",
-      "age": 1,
-      "breakout_pct": 0.58,
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.63,
       "event_date": "2026-12-23",
-      "consolidation_len": 5
+      "consolidation_len": 9
     },
     {
       "code": "194700",
@@ -1349,7 +1294,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.68,
       "event_date": "2026-12-22",
       "consolidation_len": 16
@@ -1360,10 +1305,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.62,
       "event_date": "2026-12-24",
       "consolidation_len": 8
+    },
+    {
+      "code": "002150",
+      "name": "도화엔지니어링",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_WEAK",
+      "age": 2,
+      "breakout_pct": 0.58,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
     },
     {
       "code": "049430",
@@ -1371,8 +1327,19 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
-      "breakout_pct": 0.7,
+      "age": 1,
+      "breakout_pct": 1.16,
+      "event_date": "2026-12-24",
+      "consolidation_len": 6
+    },
+    {
+      "code": "046440",
+      "name": "KG파이낸셜",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 1,
+      "breakout_pct": 1.68,
       "event_date": "2026-12-24",
       "consolidation_len": 6
     },
@@ -1382,7 +1349,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.64,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -1393,21 +1360,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.55,
       "event_date": "2026-12-23",
       "consolidation_len": 5
-    },
-    {
-      "code": "046440",
-      "name": "KG파이낸셜",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 0,
-      "breakout_pct": 1.68,
-      "event_date": "2026-12-24",
-      "consolidation_len": 6
     },
     {
       "code": "015230",
@@ -1415,21 +1371,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 4.11,
       "event_date": "2026-12-23",
       "consolidation_len": 8
-    },
-    {
-      "code": "088800",
-      "name": "에이스테크",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 4.57,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
     },
     {
       "code": "002170",
@@ -1437,21 +1382,32 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.15,
       "event_date": "2026-12-23",
       "consolidation_len": 7
     },
     {
-      "code": "024090",
-      "name": "디씨엠",
+      "code": "088800",
+      "name": "에이스테크",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 4,
-      "breakout_pct": 4.59,
-      "event_date": "2026-12-18",
-      "consolidation_len": 19
+      "breakout_pct": 4.57,
+      "event_date": "2026-12-21",
+      "consolidation_len": 5
+    },
+    {
+      "code": "024060",
+      "name": "흥구석유",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 6.56,
+      "event_date": "2026-12-28",
+      "consolidation_len": 6
     },
     {
       "code": "460850",
@@ -1459,32 +1415,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.88,
       "event_date": "2026-12-23",
       "consolidation_len": 7
-    },
-    {
-      "code": "125020",
-      "name": "티씨머티리얼즈",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 0.53,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
-    },
-    {
-      "code": "003100",
-      "name": "선광",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.73,
-      "event_date": "2026-12-23",
-      "consolidation_len": 5
     },
     {
       "code": "049960",
@@ -1492,10 +1426,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.77,
       "event_date": "2026-12-23",
       "consolidation_len": 19
+    },
+    {
+      "code": "003100",
+      "name": "선광",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.73,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
     },
     {
       "code": "238540",
@@ -1514,7 +1459,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.57,
       "event_date": "2026-12-23",
       "consolidation_len": 7
@@ -1525,7 +1470,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.52,
       "event_date": "2026-12-22",
       "consolidation_len": 5
@@ -1536,10 +1481,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.1,
       "event_date": "2026-12-23",
       "consolidation_len": 8
+    },
+    {
+      "code": "004090",
+      "name": "한국석유",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 1.53,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "040300",
@@ -1547,7 +1503,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.85,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -1558,7 +1514,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.32,
       "event_date": "2026-12-23",
       "consolidation_len": 6
@@ -1569,43 +1525,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.45,
       "event_date": "2026-12-21",
       "consolidation_len": 5
     },
     {
-      "code": "092220",
-      "name": "KEC",
+      "code": "123040",
+      "name": "엠에스오토텍",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 0.62,
-      "event_date": "2026-12-18",
+      "age": 0,
+      "breakout_pct": 0.8,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
-    },
-    {
-      "code": "039340",
-      "name": "한국경제TV",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 1.03,
-      "event_date": "2026-12-18",
-      "consolidation_len": 13
-    },
-    {
-      "code": "006620",
-      "name": "동구바이오제약",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.53,
-      "event_date": "2026-12-18",
-      "consolidation_len": 7
     },
     {
       "code": "014790",
@@ -1613,7 +1547,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.2,
       "event_date": "2026-12-23",
       "consolidation_len": 6
@@ -1624,10 +1558,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.74,
       "event_date": "2026-12-22",
       "consolidation_len": 9
+    },
+    {
+      "code": "402490",
+      "name": "그린리소스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 0.56,
+      "event_date": "2026-12-23",
+      "consolidation_len": 7
     },
     {
       "code": "058630",
@@ -1635,7 +1580,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.75,
       "event_date": "2026-12-22",
       "consolidation_len": 7
@@ -1643,13 +1588,13 @@
     {
       "code": "004890",
       "name": "동일산업",
-      "primary_case": "B",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_WEAK",
-      "age": 4,
-      "breakout_pct": 0.86,
-      "event_date": "2026-12-18",
-      "consolidation_len": 9
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.1,
+      "event_date": "2026-12-23",
+      "consolidation_len": 10
     },
     {
       "code": "021080",
@@ -1657,7 +1602,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.4,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -1668,32 +1613,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 8.19,
       "event_date": "2026-12-23",
       "consolidation_len": 6
     },
     {
-      "code": "402490",
-      "name": "그린리소스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 0.56,
-      "event_date": "2026-12-23",
-      "consolidation_len": 7
-    },
-    {
-      "code": "162300",
-      "name": "신스틸",
+      "code": "065450",
+      "name": "빅텍",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.03,
-      "event_date": "2026-12-24",
-      "consolidation_len": 5
+      "breakout_pct": 5.07,
+      "event_date": "2026-12-28",
+      "consolidation_len": 12
     },
     {
       "code": "086710",
@@ -1701,9 +1635,53 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.62,
       "event_date": "2026-12-21",
+      "consolidation_len": 14
+    },
+    {
+      "code": "162300",
+      "name": "신스틸",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 1,
+      "breakout_pct": 1.03,
+      "event_date": "2026-12-24",
+      "consolidation_len": 5
+    },
+    {
+      "code": "005860",
+      "name": "한일사료",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 1.9,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
+    },
+    {
+      "code": "066700",
+      "name": "테라젠이텍스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 4.42,
+      "event_date": "2026-12-21",
+      "consolidation_len": 6
+    },
+    {
+      "code": "004590",
+      "name": "한국가구",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 0.58,
+      "event_date": "2026-12-23",
       "consolidation_len": 14
     },
     {
@@ -1712,42 +1690,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.63,
       "event_date": "2026-12-21",
-      "consolidation_len": 9
-    },
-    {
-      "code": "004590",
-      "name": "한국가구",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 0.58,
-      "event_date": "2026-12-23",
-      "consolidation_len": 14
-    },
-    {
-      "code": "032540",
-      "name": "TJ미디어",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.51,
-      "event_date": "2026-12-18",
-      "consolidation_len": 9
-    },
-    {
-      "code": "023800",
-      "name": "인지컨트롤스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.04,
-      "event_date": "2026-12-23",
       "consolidation_len": 9
     },
     {
@@ -1756,21 +1701,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.37,
       "event_date": "2026-12-21",
       "consolidation_len": 9
     },
     {
-      "code": "066700",
-      "name": "테라젠이텍스",
+      "code": "023800",
+      "name": "인지컨트롤스",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
-      "breakout_pct": 4.42,
-      "event_date": "2026-12-21",
-      "consolidation_len": 6
+      "age": 2,
+      "breakout_pct": 1.04,
+      "event_date": "2026-12-23",
+      "consolidation_len": 9
     },
     {
       "code": "010960",
@@ -1778,7 +1723,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.12,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -1789,21 +1734,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.17,
       "event_date": "2026-12-24",
       "consolidation_len": 8
-    },
-    {
-      "code": "017370",
-      "name": "우신시스템",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 0.95,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "069730",
@@ -1811,32 +1745,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.81,
       "event_date": "2026-12-21",
       "consolidation_len": 5
-    },
-    {
-      "code": "000850",
-      "name": "화천기공",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 0,
-      "breakout_pct": 1.54,
-      "event_date": "2026-12-24",
-      "consolidation_len": 11
-    },
-    {
-      "code": "085310",
-      "name": "엔케이",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 2.16,
-      "event_date": "2026-12-22",
-      "consolidation_len": 8
     },
     {
       "code": "007980",
@@ -1844,21 +1756,32 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.52,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
     {
-      "code": "025950",
-      "name": "동신건설",
+      "code": "085310",
+      "name": "엔케이",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 3,
-      "breakout_pct": 0.59,
-      "event_date": "2026-12-21",
-      "consolidation_len": 6
+      "breakout_pct": 2.16,
+      "event_date": "2026-12-22",
+      "consolidation_len": 8
+    },
+    {
+      "code": "000850",
+      "name": "화천기공",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 1,
+      "breakout_pct": 1.54,
+      "event_date": "2026-12-24",
+      "consolidation_len": 11
     },
     {
       "code": "041930",
@@ -1866,21 +1789,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.81,
       "event_date": "2026-12-22",
       "consolidation_len": 9
     },
     {
-      "code": "100030",
-      "name": "인지소프트",
+      "code": "025950",
+      "name": "동신건설",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 4,
-      "breakout_pct": 0.95,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "breakout_pct": 0.59,
+      "event_date": "2026-12-21",
+      "consolidation_len": 6
     },
     {
       "code": "024830",
@@ -1888,10 +1811,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.63,
       "event_date": "2026-12-24",
       "consolidation_len": 9
+    },
+    {
+      "code": "347890",
+      "name": "엠엑스온",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 2.78,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "068290",
@@ -1899,7 +1833,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.59,
       "event_date": "2026-12-23",
       "consolidation_len": 7
@@ -1910,7 +1844,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.82,
       "event_date": "2026-12-22",
       "consolidation_len": 5
@@ -1921,7 +1855,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 3.75,
       "event_date": "2026-12-21",
       "consolidation_len": 9
@@ -1932,21 +1866,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.08,
       "event_date": "2026-12-21",
       "consolidation_len": 6
     },
     {
-      "code": "318160",
-      "name": "셀바이오휴먼텍",
+      "code": "020710",
+      "name": "시공테크",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
-      "breakout_pct": 0.5,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
+      "age": 0,
+      "breakout_pct": 0.64,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "054040",
@@ -1954,21 +1888,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.7,
       "event_date": "2026-12-24",
       "consolidation_len": 15
-    },
-    {
-      "code": "058820",
-      "name": "CMG제약",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 3.88,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "162120",
@@ -1976,10 +1899,32 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 13.56,
       "event_date": "2026-12-23",
       "consolidation_len": 7
+    },
+    {
+      "code": "081150",
+      "name": "티플랙스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 3,
+      "breakout_pct": 5.38,
+      "event_date": "2026-12-22",
+      "consolidation_len": 9
+    },
+    {
+      "code": "318160",
+      "name": "셀바이오휴먼텍",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 0.5,
+      "event_date": "2026-12-21",
+      "consolidation_len": 5
     },
     {
       "code": "019680",
@@ -1987,7 +1932,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.94,
       "event_date": "2026-12-23",
       "consolidation_len": 6
@@ -1998,9 +1943,20 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 8.09,
       "event_date": "2026-12-21",
+      "consolidation_len": 6
+    },
+    {
+      "code": "024740",
+      "name": "한일단조",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 1.87,
+      "event_date": "2026-12-28",
       "consolidation_len": 6
     },
     {
@@ -2009,7 +1965,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.87,
       "event_date": "2026-12-22",
       "consolidation_len": 10
@@ -2020,153 +1976,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.73,
       "event_date": "2026-12-21",
       "consolidation_len": 13
     },
     {
-      "code": "081150",
-      "name": "티플랙스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 5.38,
-      "event_date": "2026-12-22",
-      "consolidation_len": 9
-    },
-    {
-      "code": "000950",
-      "name": "전방",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 5.28,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
-    },
-    {
-      "code": "039240",
-      "name": "경남스틸",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.27,
-      "event_date": "2026-12-18",
-      "consolidation_len": 7
-    },
-    {
-      "code": "303360",
-      "name": "프로티아",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.24,
-      "event_date": "2026-12-18",
-      "consolidation_len": 10
-    },
-    {
-      "code": "038010",
-      "name": "제일테크노스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 1,
-      "breakout_pct": 1.55,
-      "event_date": "2026-12-23",
-      "consolidation_len": 9
-    },
-    {
-      "code": "420570",
-      "name": "제이투케이바이오",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 3.5,
-      "event_date": "2026-12-21",
-      "consolidation_len": 7
-    },
-    {
-      "code": "314140",
-      "name": "알피바이오",
+      "code": "290270",
+      "name": "휴네시온",
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
-      "breakout_pct": 1.04,
-      "event_date": "2026-12-23",
-      "consolidation_len": 5
-    },
-    {
-      "code": "109080",
-      "name": "옵티시스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 4.43,
-      "event_date": "2026-12-21",
-      "consolidation_len": 5
-    },
-    {
-      "code": "003310",
-      "name": "대주산업",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 0.6,
-      "event_date": "2026-12-21",
-      "consolidation_len": 9
-    },
-    {
-      "code": "200580",
-      "name": "메디쎄이",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 3.67,
-      "event_date": "2026-12-21",
-      "consolidation_len": 11
-    },
-    {
-      "code": "189980",
-      "name": "흥국에프엔비",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
       "age": 0,
-      "breakout_pct": 5.0,
-      "event_date": "2026-12-24",
-      "consolidation_len": 11
-    },
-    {
-      "code": "114450",
-      "name": "그린생명과학",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.57,
-      "event_date": "2026-12-18",
-      "consolidation_len": 11
-    },
-    {
-      "code": "413640",
-      "name": "비아이매트릭스",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 3,
-      "breakout_pct": 1.09,
-      "event_date": "2026-12-21",
-      "consolidation_len": 8
+      "breakout_pct": 2.65,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "000910",
@@ -2174,21 +1998,87 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 12.55,
       "event_date": "2026-12-22",
       "consolidation_len": 5
     },
     {
-      "code": "078860",
-      "name": "아이오케이이엔엠",
+      "code": "038010",
+      "name": "제일테크노스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 2,
+      "breakout_pct": 1.55,
+      "event_date": "2026-12-23",
+      "consolidation_len": 9
+    },
+    {
+      "code": "314140",
+      "name": "알피바이오",
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 0,
-      "breakout_pct": 9.41,
-      "event_date": "2026-12-24",
+      "age": 2,
+      "breakout_pct": 1.04,
+      "event_date": "2026-12-23",
+      "consolidation_len": 5
+    },
+    {
+      "code": "420570",
+      "name": "제이투케이바이오",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 3.5,
+      "event_date": "2026-12-21",
       "consolidation_len": 7
+    },
+    {
+      "code": "189980",
+      "name": "흥국에프엔비",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 1,
+      "breakout_pct": 5.0,
+      "event_date": "2026-12-24",
+      "consolidation_len": 11
+    },
+    {
+      "code": "200580",
+      "name": "메디쎄이",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_WEAK",
+      "age": 0,
+      "breakout_pct": 1.46,
+      "event_date": "2026-12-28",
+      "consolidation_len": 8
+    },
+    {
+      "code": "003310",
+      "name": "대주산업",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 0.6,
+      "event_date": "2026-12-21",
+      "consolidation_len": 9
+    },
+    {
+      "code": "109080",
+      "name": "옵티시스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 4.43,
+      "event_date": "2026-12-21",
+      "consolidation_len": 5
     },
     {
       "code": "263700",
@@ -2196,21 +2086,32 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 7.78,
       "event_date": "2026-12-21",
       "consolidation_len": 6
     },
     {
-      "code": "180060",
-      "name": "탑선",
-      "primary_case": "A",
+      "code": "413640",
+      "name": "비아이매트릭스",
+      "primary_case": "B",
       "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 2.14,
-      "event_date": "2026-12-22",
-      "consolidation_len": 6
+      "tags": "FAIL_STRONG",
+      "age": 4,
+      "breakout_pct": 1.09,
+      "event_date": "2026-12-21",
+      "consolidation_len": 8
+    },
+    {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 1,
+      "breakout_pct": 9.41,
+      "event_date": "2026-12-24",
+      "consolidation_len": 7
     },
     {
       "code": "134790",
@@ -2218,7 +2119,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 2.72,
       "event_date": "2026-12-23",
       "consolidation_len": 11
@@ -2229,10 +2130,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.85,
       "event_date": "2026-12-21",
       "consolidation_len": 7
+    },
+    {
+      "code": "180060",
+      "name": "탑선",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 3,
+      "breakout_pct": 2.14,
+      "event_date": "2026-12-22",
+      "consolidation_len": 6
     },
     {
       "code": "376290",
@@ -2240,54 +2152,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.05,
       "event_date": "2026-12-23",
       "consolidation_len": 6
-    },
-    {
-      "code": "042110",
-      "name": "에스씨디",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 4.5,
-      "event_date": "2026-12-21",
-      "consolidation_len": 7
-    },
-    {
-      "code": "189860",
-      "name": "서전기전",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.78,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
-    },
-    {
-      "code": "332290",
-      "name": "누보",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 0,
-      "breakout_pct": 7.62,
-      "event_date": "2026-12-24",
-      "consolidation_len": 6
-    },
-    {
-      "code": "027830",
-      "name": "대성창투",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 3.34,
-      "event_date": "2026-12-21",
-      "consolidation_len": 13
     },
     {
       "code": "011230",
@@ -2295,21 +2163,54 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 15.78,
       "event_date": "2026-12-23",
       "consolidation_len": 5
     },
     {
-      "code": "059100",
-      "name": "아이컴포넌트",
+      "code": "002920",
+      "name": "유성기업",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.76,
-      "event_date": "2026-12-24",
+      "breakout_pct": 1.74,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
+    },
+    {
+      "code": "042110",
+      "name": "에스씨디",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 4.5,
+      "event_date": "2026-12-21",
+      "consolidation_len": 7
+    },
+    {
+      "code": "027830",
+      "name": "대성창투",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 4,
+      "breakout_pct": 3.34,
+      "event_date": "2026-12-21",
+      "consolidation_len": 13
+    },
+    {
+      "code": "332290",
+      "name": "누보",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 1,
+      "breakout_pct": 7.62,
+      "event_date": "2026-12-24",
+      "consolidation_len": 6
     },
     {
       "code": "200780",
@@ -2317,10 +2218,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 3.94,
       "event_date": "2026-12-23",
       "consolidation_len": 9
+    },
+    {
+      "code": "059100",
+      "name": "아이컴포넌트",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 1,
+      "breakout_pct": 1.76,
+      "event_date": "2026-12-24",
+      "consolidation_len": 5
     },
     {
       "code": "057540",
@@ -2328,7 +2240,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 3.16,
       "event_date": "2026-12-22",
       "consolidation_len": 6
@@ -2339,20 +2251,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.68,
       "event_date": "2026-12-21",
-      "consolidation_len": 7
-    },
-    {
-      "code": "006920",
-      "name": "모헨즈",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.75,
-      "event_date": "2026-12-18",
       "consolidation_len": 7
     },
     {
@@ -2361,21 +2262,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.04,
       "event_date": "2026-12-21",
       "consolidation_len": 6
-    },
-    {
-      "code": "021650",
-      "name": "한국큐빅",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.8,
-      "event_date": "2026-12-18",
-      "consolidation_len": 15
     },
     {
       "code": "080520",
@@ -2383,21 +2273,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.85,
       "event_date": "2026-12-21",
       "consolidation_len": 6
-    },
-    {
-      "code": "016920",
-      "name": "카스",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 3,
-      "breakout_pct": 2.51,
-      "event_date": "2026-12-21",
-      "consolidation_len": 7
     },
     {
       "code": "277410",
@@ -2405,21 +2284,32 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.36,
       "event_date": "2026-12-21",
       "consolidation_len": 7
     },
     {
-      "code": "049120",
-      "name": "파인디앤씨",
+      "code": "016920",
+      "name": "카스",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
       "age": 4,
-      "breakout_pct": 0.9,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "breakout_pct": 2.51,
+      "event_date": "2026-12-21",
+      "consolidation_len": 7
+    },
+    {
+      "code": "115160",
+      "name": "휴맥스",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.98,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "318000",
@@ -2427,7 +2317,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.96,
       "event_date": "2026-12-24",
       "consolidation_len": 8
@@ -2438,7 +2328,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.92,
       "event_date": "2026-12-22",
       "consolidation_len": 5
@@ -2449,43 +2339,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 5.88,
       "event_date": "2026-12-21",
       "consolidation_len": 5
-    },
-    {
-      "code": "052960",
-      "name": "태양3C",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.44,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
-    },
-    {
-      "code": "080470",
-      "name": "성창오토텍",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.6,
-      "event_date": "2026-12-18",
-      "consolidation_len": 9
-    },
-    {
-      "code": "024940",
-      "name": "PN풍년",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 1.16,
-      "event_date": "2026-12-22",
-      "consolidation_len": 10
     },
     {
       "code": "048830",
@@ -2493,21 +2350,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.96,
       "event_date": "2026-12-24",
       "consolidation_len": 11
     },
     {
-      "code": "208850",
-      "name": "이비테크",
+      "code": "024940",
+      "name": "PN풍년",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 2.09,
-      "event_date": "2026-12-18",
-      "consolidation_len": 13
+      "age": 3,
+      "breakout_pct": 1.16,
+      "event_date": "2026-12-22",
+      "consolidation_len": 10
     },
     {
       "code": "103230",
@@ -2515,7 +2372,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.4,
       "event_date": "2026-12-22",
       "consolidation_len": 6
@@ -2537,7 +2394,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.56,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -2550,7 +2407,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.59,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -2562,9 +2419,9 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 0.51,
-      "event_date": "2026-12-24",
-      "consolidation_len": 5
+      "breakout_pct": 0.56,
+      "event_date": "2026-12-28",
+      "consolidation_len": 6
     },
     {
       "code": "AIG",
@@ -2572,21 +2429,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.23,
       "event_date": "2026-12-24",
       "consolidation_len": 9
     },
     {
-      "code": "AKAM",
-      "name": "Akamai Technologies",
-      "primary_case": "B",
+      "code": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 3.77,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.57,
+      "event_date": "2026-12-28",
+      "consolidation_len": 11
     },
     {
       "code": "AMP",
@@ -2594,7 +2451,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.23,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -2605,21 +2462,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.88,
       "event_date": "2026-12-24",
       "consolidation_len": 8
-    },
-    {
-      "code": "AMZN",
-      "name": "Amazon",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.08,
-      "event_date": "2026-12-18",
-      "consolidation_len": 11
     },
     {
       "code": "ANIP",
@@ -2627,7 +2473,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.51,
       "event_date": "2026-12-23",
       "consolidation_len": 16
@@ -2638,7 +2484,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.34,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -2649,21 +2495,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.64,
       "event_date": "2026-12-21",
       "consolidation_len": 5
-    },
-    {
-      "code": "AVO",
-      "name": "Mission Produce Inc",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 1.3,
-      "event_date": "2026-12-18",
-      "consolidation_len": 8
     },
     {
       "code": "AZO",
@@ -2671,7 +2506,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.45,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -2682,7 +2517,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.77,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -2693,7 +2528,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.59,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -2704,7 +2539,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.83,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -2715,7 +2550,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.07,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -2726,7 +2561,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.5,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -2737,20 +2572,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.0,
       "event_date": "2026-12-22",
-      "consolidation_len": 5
-    },
-    {
-      "code": "BSP",
-      "name": "Bending Spoons SpA",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 5.09,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -2759,7 +2583,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.86,
       "event_date": "2026-12-24",
       "consolidation_len": 8
@@ -2770,7 +2594,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.64,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -2781,7 +2605,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.78,
       "event_date": "2026-12-23",
       "consolidation_len": 15
@@ -2792,7 +2616,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.68,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -2803,7 +2627,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.84,
       "event_date": "2026-12-23",
       "consolidation_len": 6
@@ -2814,10 +2638,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.47,
       "event_date": "2026-12-24",
       "consolidation_len": 8
+    },
+    {
+      "code": "CCEC",
+      "name": "Capital Clean Energy Carriers Corp",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_WEAK",
+      "age": 0,
+      "breakout_pct": 1.09,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "CCI",
@@ -2825,20 +2660,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.57,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "CCL",
-      "name": "Carnival Corporation",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 2.39,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -2847,7 +2671,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.76,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -2858,7 +2682,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.01,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -2869,7 +2693,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.64,
       "event_date": "2026-12-22",
       "consolidation_len": 8
@@ -2880,7 +2704,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.32,
       "event_date": "2026-12-21",
       "consolidation_len": 6
@@ -2891,7 +2715,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.4,
       "event_date": "2026-12-21",
       "consolidation_len": 6
@@ -2902,20 +2726,31 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.53,
       "event_date": "2026-12-21",
       "consolidation_len": 8
     },
     {
-      "code": "CLBT",
-      "name": "Cellebrite DI Ltd",
+      "code": "CINF",
+      "name": "Cincinnati Financial",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 1.77,
-      "event_date": "2026-12-18",
+      "age": 0,
+      "breakout_pct": 0.51,
+      "event_date": "2026-12-28",
+      "consolidation_len": 10
+    },
+    {
+      "code": "CMCSA",
+      "name": "Comcast",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.86,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
     },
     {
@@ -2924,7 +2759,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.9,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -2935,7 +2770,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.91,
       "event_date": "2026-12-24",
       "consolidation_len": 8
@@ -2943,12 +2778,12 @@
     {
       "code": "COKE",
       "name": "Coca-Cola Consolidated  Inc.",
-      "primary_case": "A",
+      "primary_case": "B",
       "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 3.46,
-      "event_date": "2026-12-18",
+      "tags": "FAIL_WEAK",
+      "age": 0,
+      "breakout_pct": 1.19,
+      "event_date": "2026-12-28",
       "consolidation_len": 6
     },
     {
@@ -2957,7 +2792,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.4,
       "event_date": "2026-12-21",
       "consolidation_len": 12
@@ -2968,10 +2803,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.39,
       "event_date": "2026-12-21",
       "consolidation_len": 6
+    },
+    {
+      "code": "CPB",
+      "name": "Campbell's Co",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 2.73,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "CPRT",
@@ -2979,7 +2825,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.03,
       "event_date": "2026-12-21",
       "consolidation_len": 6
@@ -2990,7 +2836,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.48,
       "event_date": "2026-12-24",
       "consolidation_len": 32
@@ -3001,7 +2847,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.61,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3012,10 +2858,21 @@
       "primary_case": "B",
       "primary_tf": "W",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.23,
       "event_date": "2026-12-18",
       "consolidation_len": 4
+    },
+    {
+      "code": "CVLT",
+      "name": "Commvault Systems  Inc.",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.61,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "CVX",
@@ -3023,10 +2880,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
-      "breakout_pct": 1.05,
-      "event_date": "2026-12-21",
-      "consolidation_len": 6
+      "age": 0,
+      "breakout_pct": 1.08,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "CWEN",
@@ -3034,7 +2891,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.46,
       "event_date": "2026-12-24",
       "consolidation_len": 13
@@ -3045,32 +2902,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.61,
       "event_date": "2026-12-24",
       "consolidation_len": 7
-    },
-    {
-      "code": "DCBO",
-      "name": "Docebo Inc.",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 0.74,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
-    },
-    {
-      "code": "DDI",
-      "name": "DoubleDown Interactive Co Ltd ADR",
-      "primary_case": "A",
-      "primary_tf": "W",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 2.22,
-      "event_date": "2026-12-11",
-      "consolidation_len": 4
     },
     {
       "code": "DHC",
@@ -3078,7 +2913,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.85,
       "event_date": "2026-12-21",
       "consolidation_len": 13
@@ -3089,10 +2924,21 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.19,
       "event_date": "2026-12-23",
       "consolidation_len": 6
+    },
+    {
+      "code": "DKNG",
+      "name": "DraftKings Inc.",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.71,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "DMIIU",
@@ -3111,7 +2957,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.14,
       "event_date": "2026-12-24",
       "consolidation_len": 13
@@ -3122,7 +2968,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.77,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3133,32 +2979,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.23,
       "event_date": "2026-12-24",
       "consolidation_len": 5
-    },
-    {
-      "code": "DRI",
-      "name": "Darden Restaurants",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 3.77,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
-    },
-    {
-      "code": "DRS",
-      "name": "Leonardo DRS Inc",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 0.58,
-      "event_date": "2026-12-18",
-      "consolidation_len": 7
     },
     {
       "code": "DVN",
@@ -3166,21 +2990,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.38,
       "event_date": "2026-12-22",
       "consolidation_len": 7
     },
     {
-      "code": "EMR",
-      "name": "Emerson Electric",
+      "code": "EG",
+      "name": "Everest Group",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 0.91,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
+      "age": 0,
+      "breakout_pct": 0.61,
+      "event_date": "2026-12-28",
+      "consolidation_len": 10
     },
     {
       "code": "EOG",
@@ -3188,7 +3012,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.18,
       "event_date": "2026-12-21",
       "consolidation_len": 6
@@ -3199,7 +3023,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.23,
       "event_date": "2026-12-23",
       "consolidation_len": 6
@@ -3210,20 +3034,9 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.05,
       "event_date": "2026-12-21",
-      "consolidation_len": 7
-    },
-    {
-      "code": "ETON",
-      "name": "Eton Pharmaceuticals Inc",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 1.87,
-      "event_date": "2026-12-18",
       "consolidation_len": 7
     },
     {
@@ -3232,7 +3045,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.78,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -3243,7 +3056,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.19,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -3254,10 +3067,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.77,
       "event_date": "2026-12-22",
       "consolidation_len": 7
+    },
+    {
+      "code": "EXLS",
+      "name": "ExlService Holdings  Inc.",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.58,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "F",
@@ -3265,7 +3089,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 4.69,
       "event_date": "2026-12-21",
       "consolidation_len": 8
@@ -3277,20 +3101,9 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 0.63,
-      "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "FIVN",
-      "name": "Five9  Inc",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 3.12,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "breakout_pct": 0.5,
+      "event_date": "2026-12-28",
+      "consolidation_len": 6
     },
     {
       "code": "FOX",
@@ -3298,7 +3111,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.17,
       "event_date": "2026-12-22",
       "consolidation_len": 5
@@ -3309,20 +3122,9 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 1.2,
       "event_date": "2026-12-22",
-      "consolidation_len": 5
-    },
-    {
-      "code": "FTAI",
-      "name": "FTAI Aviation Ltd.",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.27,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -3342,21 +3144,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.95,
       "event_date": "2026-12-21",
       "consolidation_len": 6
-    },
-    {
-      "code": "GDYN",
-      "name": "Grid Dynamics Holdings  Inc.",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 2.16,
-      "event_date": "2026-12-18",
-      "consolidation_len": 8
     },
     {
       "code": "GE",
@@ -3364,7 +3155,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.77,
       "event_date": "2026-12-23",
       "consolidation_len": 8
@@ -3375,10 +3166,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
-      "breakout_pct": 0.94,
-      "event_date": "2026-12-22",
-      "consolidation_len": 5
+      "age": 0,
+      "breakout_pct": 1.24,
+      "event_date": "2026-12-28",
+      "consolidation_len": 6
     },
     {
       "code": "GLNG",
@@ -3386,7 +3177,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.05,
       "event_date": "2026-12-24",
       "consolidation_len": 8
@@ -3397,21 +3188,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.85,
       "event_date": "2026-12-24",
       "consolidation_len": 7
-    },
-    {
-      "code": "GOOGM",
-      "name": "Alphabet Dep Shs Repstg 1 20Th Int Mandatory Conv Prf Shs Ser A",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 0.78,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "GPC",
@@ -3419,7 +3199,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.7,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3430,7 +3210,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.81,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -3441,7 +3221,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.13,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -3463,7 +3243,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.97,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -3474,7 +3254,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.49,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3485,21 +3265,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.02,
       "event_date": "2026-12-22",
       "consolidation_len": 7
-    },
-    {
-      "code": "HLIT",
-      "name": "Harmonic Inc.",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 0.98,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "HQY",
@@ -3507,7 +3276,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.9,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3519,9 +3288,9 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.38,
-      "event_date": "2026-12-24",
-      "consolidation_len": 6
+      "breakout_pct": 3.3,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "HWM",
@@ -3529,7 +3298,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.67,
       "event_date": "2026-12-24",
       "consolidation_len": 8
@@ -3540,7 +3309,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.36,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3551,7 +3320,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.07,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -3562,7 +3331,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.84,
       "event_date": "2026-12-24",
       "consolidation_len": 12
@@ -3573,7 +3342,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.97,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3584,7 +3353,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.79,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3595,7 +3364,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.42,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -3606,7 +3375,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.04,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -3617,7 +3386,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.95,
       "event_date": "2026-12-21",
       "consolidation_len": 7
@@ -3628,7 +3397,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.62,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -3639,7 +3408,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.6,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3650,7 +3419,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.65,
       "event_date": "2026-12-23",
       "consolidation_len": 7
@@ -3661,7 +3430,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.02,
       "event_date": "2026-12-21",
       "consolidation_len": 7
@@ -3672,9 +3441,20 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.59,
       "event_date": "2026-12-24",
+      "consolidation_len": 5
+    },
+    {
+      "code": "KHC",
+      "name": "Kraft Heinz",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.51,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
     },
     {
@@ -3683,10 +3463,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.07,
       "event_date": "2026-12-21",
       "consolidation_len": 6
+    },
+    {
+      "code": "KR",
+      "name": "Kroger",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.68,
+      "event_date": "2026-12-28",
+      "consolidation_len": 12
     },
     {
       "code": "KYIV",
@@ -3694,7 +3485,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.41,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -3705,7 +3496,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.16,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -3716,7 +3507,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 3.49,
       "event_date": "2026-12-21",
       "consolidation_len": 6
@@ -3727,7 +3518,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.68,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -3738,7 +3529,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.08,
       "event_date": "2026-12-21",
       "consolidation_len": 10
@@ -3749,7 +3540,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.8,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3760,7 +3551,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 3.76,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -3771,7 +3562,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.9,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -3782,7 +3573,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 2.13,
       "event_date": "2026-12-21",
       "consolidation_len": 5
@@ -3793,7 +3584,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 3.13,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -3804,7 +3595,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.18,
       "event_date": "2026-12-24",
       "consolidation_len": 7
@@ -3815,7 +3606,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.77,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3826,7 +3617,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.58,
       "event_date": "2026-12-24",
       "consolidation_len": 10
@@ -3837,7 +3628,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.78,
       "event_date": "2026-12-24",
       "consolidation_len": 20
@@ -3848,7 +3639,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.51,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3859,7 +3650,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.14,
       "event_date": "2026-12-21",
       "consolidation_len": 8
@@ -3870,7 +3661,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 2.02,
       "event_date": "2026-12-22",
       "consolidation_len": 7
@@ -3881,7 +3672,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.93,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3892,7 +3683,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.22,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -3903,21 +3694,21 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.03,
       "event_date": "2026-12-21",
       "consolidation_len": 5
     },
     {
-      "code": "MSFT",
-      "name": "Microsoft",
+      "code": "MZTI",
+      "name": "The Marzetti Company",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 2.01,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "age": 0,
+      "breakout_pct": 3.3,
+      "event_date": "2026-12-28",
+      "consolidation_len": 8
     },
     {
       "code": "NEM",
@@ -3925,7 +3716,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.7,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -3936,7 +3727,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.57,
       "event_date": "2026-12-21",
       "consolidation_len": 6
@@ -3947,21 +3738,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.51,
       "event_date": "2026-12-24",
       "consolidation_len": 11
-    },
-    {
-      "code": "NUE",
-      "name": "Nucor",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 4.83,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
     },
     {
       "code": "NYAX",
@@ -3969,7 +3749,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.73,
       "event_date": "2026-12-23",
       "consolidation_len": 10
@@ -3980,21 +3760,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.94,
       "event_date": "2026-12-24",
       "consolidation_len": 7
     },
     {
-      "code": "OPRA",
-      "name": "Opera Ltd",
-      "primary_case": "A",
+      "code": "OLLI",
+      "name": "Ollie's Bargain Outlet Holdings  Inc.",
+      "primary_case": "B",
       "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.64,
-      "event_date": "2026-12-18",
-      "consolidation_len": 8
+      "tags": "FAIL_STRONG",
+      "age": 0,
+      "breakout_pct": 0.78,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "ORLY",
@@ -4003,9 +3783,9 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.01,
-      "event_date": "2026-12-24",
-      "consolidation_len": 6
+      "breakout_pct": 0.66,
+      "event_date": "2026-12-28",
+      "consolidation_len": 7
     },
     {
       "code": "OXY",
@@ -4013,10 +3793,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
-      "breakout_pct": 0.79,
-      "event_date": "2026-12-21",
-      "consolidation_len": 6
+      "age": 0,
+      "breakout_pct": 0.59,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "PAHC",
@@ -4024,21 +3804,32 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 3.03,
       "event_date": "2026-12-21",
       "consolidation_len": 7
     },
     {
-      "code": "PANW",
-      "name": "Palo Alto Networks",
-      "primary_case": "B",
+      "code": "PCTY",
+      "name": "Paylocity Holding Corp",
+      "primary_case": "A",
       "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 1.29,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.52,
+      "event_date": "2026-12-28",
+      "consolidation_len": 6
+    },
+    {
+      "code": "PEGA",
+      "name": "Pegasystems Inc.",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.53,
+      "event_date": "2026-12-28",
+      "consolidation_len": 9
     },
     {
       "code": "PFE",
@@ -4046,7 +3837,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.83,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -4057,21 +3848,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.85,
       "event_date": "2026-12-24",
       "consolidation_len": 20
     },
     {
-      "code": "PLUS",
-      "name": "ePlus inc.",
+      "code": "PLMR",
+      "name": "Palomar Holdings  Inc.",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 2.57,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
+      "age": 0,
+      "breakout_pct": 1.43,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     },
     {
       "code": "PNC",
@@ -4079,7 +3870,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.66,
       "event_date": "2026-12-24",
       "consolidation_len": 9
@@ -4090,20 +3881,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.12,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "PSX",
-      "name": "Phillips 66",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.89,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -4112,20 +3892,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.23,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "ROK",
-      "name": "Rockwell Automation",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.81,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -4134,7 +3903,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.88,
       "event_date": "2026-12-23",
       "consolidation_len": 7
@@ -4146,7 +3915,7 @@
       "primary_tf": "M",
       "tags": "",
       "age": 0,
-      "breakout_pct": 0.52,
+      "breakout_pct": 0.6,
       "event_date": "2026-12-31",
       "consolidation_len": 4
     },
@@ -4156,21 +3925,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.8,
       "event_date": "2026-12-24",
       "consolidation_len": 9
-    },
-    {
-      "code": "SBLK",
-      "name": "Star Bulk Carriers Corp.",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 0.76,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
     },
     {
       "code": "SBRA",
@@ -4178,21 +3936,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.85,
       "event_date": "2026-12-24",
       "consolidation_len": 16
     },
     {
-      "code": "SCSC",
-      "name": "ScanSource  Inc.",
+      "code": "SBUX",
+      "name": "Starbucks",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 4.18,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
+      "age": 0,
+      "breakout_pct": 0.61,
+      "event_date": "2026-12-28",
+      "consolidation_len": 11
     },
     {
       "code": "SGRY",
@@ -4200,7 +3958,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 1.44,
       "event_date": "2026-12-23",
       "consolidation_len": 5
@@ -4211,7 +3969,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.1,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -4222,7 +3980,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.53,
       "event_date": "2026-12-24",
       "consolidation_len": 6
@@ -4233,7 +3991,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.77,
       "event_date": "2026-12-22",
       "consolidation_len": 6
@@ -4245,9 +4003,9 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.21,
-      "event_date": "2026-12-24",
-      "consolidation_len": 7
+      "breakout_pct": 0.94,
+      "event_date": "2026-12-28",
+      "consolidation_len": 8
     },
     {
       "code": "SKYW",
@@ -4255,21 +4013,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.62,
       "event_date": "2026-12-23",
       "consolidation_len": 5
-    },
-    {
-      "code": "SLAB",
-      "name": "Silicon Laboratories Inc",
-      "primary_case": "A",
-      "primary_tf": "W",
-      "tags": "",
-      "age": 2,
-      "breakout_pct": 0.56,
-      "event_date": "2026-12-11",
-      "consolidation_len": 20
     },
     {
       "code": "SLM",
@@ -4277,7 +4024,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.91,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -4288,7 +4035,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.67,
       "event_date": "2026-12-24",
       "consolidation_len": 14
@@ -4299,21 +4046,21 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.06,
       "event_date": "2026-12-24",
       "consolidation_len": 5
     },
     {
-      "code": "STRA",
-      "name": "Strategic Education  Inc.",
+      "code": "STRC",
+      "name": "Strategy Variable Rate Perpetual Stretch Prf Shs Series A",
       "primary_case": "A",
-      "primary_tf": "D",
+      "primary_tf": "M",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 0.71,
-      "event_date": "2026-12-18",
-      "consolidation_len": 8
+      "age": 0,
+      "breakout_pct": 0.75,
+      "event_date": "2026-12-31",
+      "consolidation_len": 3
     },
     {
       "code": "STT",
@@ -4321,21 +4068,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.83,
       "event_date": "2026-12-24",
       "consolidation_len": 9
-    },
-    {
-      "code": "SUPN",
-      "name": "Supernus  Inc.",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 0.85,
-      "event_date": "2026-12-18",
-      "consolidation_len": 17
     },
     {
       "code": "SWK",
@@ -4343,7 +4079,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.57,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -4354,32 +4090,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.98,
       "event_date": "2026-12-24",
       "consolidation_len": 5
-    },
-    {
-      "code": "T",
-      "name": "AT&T",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 0.6,
-      "event_date": "2026-12-18",
-      "consolidation_len": 14
-    },
-    {
-      "code": "TDG",
-      "name": "TransDigm Group",
-      "primary_case": "B",
-      "primary_tf": "W",
-      "tags": "FAIL_STRONG",
-      "age": 2,
-      "breakout_pct": 1.76,
-      "event_date": "2026-12-11",
-      "consolidation_len": 4
     },
     {
       "code": "TDY",
@@ -4387,21 +4101,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.71,
       "event_date": "2026-12-21",
       "consolidation_len": 10
-    },
-    {
-      "code": "TEL",
-      "name": "TE Connectivity",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.04,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "THRM",
@@ -4409,7 +4112,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.66,
       "event_date": "2026-12-21",
       "consolidation_len": 8
@@ -4420,43 +4123,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 2,
+      "age": 3,
       "breakout_pct": 0.66,
       "event_date": "2026-12-22",
       "consolidation_len": 5
-    },
-    {
-      "code": "TLN",
-      "name": "Talen Energy Corporation",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_STRONG",
-      "age": 4,
-      "breakout_pct": 2.1,
-      "event_date": "2026-12-18",
-      "consolidation_len": 8
-    },
-    {
-      "code": "TLX",
-      "name": "Telix Pharmaceuticals Limited ADR",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.05,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.04,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "TPR",
@@ -4464,20 +4134,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.94,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "TRGP",
-      "name": "Targa Resources",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.51,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -4486,9 +4145,20 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 2.03,
       "event_date": "2026-12-24",
+      "consolidation_len": 5
+    },
+    {
+      "code": "TRMD",
+      "name": "Torm PLC",
+      "primary_case": "B",
+      "primary_tf": "D",
+      "tags": "FAIL_STRONG",
+      "age": 0,
+      "breakout_pct": 2.89,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
     },
     {
@@ -4497,7 +4167,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 0.85,
       "event_date": "2026-12-21",
       "consolidation_len": 8
@@ -4509,8 +4179,8 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.25,
-      "event_date": "2026-12-24",
+      "breakout_pct": 1.64,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
     },
     {
@@ -4519,21 +4189,10 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.64,
       "event_date": "2026-12-23",
       "consolidation_len": 10
-    },
-    {
-      "code": "UHS",
-      "name": "Universal Health Services",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.25,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
     },
     {
       "code": "UMBFO",
@@ -4541,7 +4200,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.84,
       "event_date": "2026-12-24",
       "consolidation_len": 60
@@ -4552,20 +4211,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.81,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "URI",
-      "name": "United Rentals",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.9,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -4574,7 +4222,7 @@
       "primary_case": "B",
       "primary_tf": "W",
       "tags": "FAIL_STRONG",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.34,
       "event_date": "2026-12-25",
       "consolidation_len": 4
@@ -4585,7 +4233,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.51,
       "event_date": "2026-12-23",
       "consolidation_len": 19
@@ -4596,7 +4244,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.62,
       "event_date": "2026-12-24",
       "consolidation_len": 5
@@ -4607,7 +4255,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 0.6,
       "event_date": "2026-12-24",
       "consolidation_len": 12
@@ -4618,9 +4266,9 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_STRONG",
-      "age": 3,
-      "breakout_pct": 2.64,
-      "event_date": "2026-12-21",
+      "age": 0,
+      "breakout_pct": 1.44,
+      "event_date": "2026-12-28",
       "consolidation_len": 5
     },
     {
@@ -4629,7 +4277,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.42,
       "event_date": "2026-12-24",
       "consolidation_len": 12
@@ -4637,24 +4285,13 @@
     {
       "code": "VZ",
       "name": "Verizon",
-      "primary_case": "B",
-      "primary_tf": "D",
-      "tags": "FAIL_WEAK",
-      "age": 4,
-      "breakout_pct": 1.11,
-      "event_date": "2026-12-18",
-      "consolidation_len": 21
-    },
-    {
-      "code": "WAY",
-      "name": "Waystar Holding Corp.",
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 4,
-      "breakout_pct": 1.63,
-      "event_date": "2026-12-18",
-      "consolidation_len": 6
+      "age": 2,
+      "breakout_pct": 0.59,
+      "event_date": "2026-12-23",
+      "consolidation_len": 14
     },
     {
       "code": "WELL",
@@ -4662,21 +4299,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.44,
       "event_date": "2026-12-24",
       "consolidation_len": 14
-    },
-    {
-      "code": "WFC",
-      "name": "Wells Fargo",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.58,
-      "event_date": "2026-12-18",
-      "consolidation_len": 5
     },
     {
       "code": "WLFC",
@@ -4684,20 +4310,9 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 0,
+      "age": 1,
       "breakout_pct": 1.32,
       "event_date": "2026-12-24",
-      "consolidation_len": 5
-    },
-    {
-      "code": "WMB",
-      "name": "Williams Companies",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 2.02,
-      "event_date": "2026-12-18",
       "consolidation_len": 5
     },
     {
@@ -4706,7 +4321,7 @@
       "primary_case": "B",
       "primary_tf": "D",
       "tags": "FAIL_WEAK",
-      "age": 3,
+      "age": 4,
       "breakout_pct": 1.32,
       "event_date": "2026-12-21",
       "consolidation_len": 12
@@ -4717,7 +4332,7 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
+      "age": 2,
       "breakout_pct": 0.67,
       "event_date": "2026-12-23",
       "consolidation_len": 16
@@ -4728,10 +4343,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 3,
-      "breakout_pct": 0.74,
-      "event_date": "2026-12-21",
-      "consolidation_len": 6
+      "age": 0,
+      "breakout_pct": 0.54,
+      "event_date": "2026-12-28",
+      "consolidation_len": 5
     }
   ]
 }
