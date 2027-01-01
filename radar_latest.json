@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "kr": [
     {
       "code": "207940",
@@ -2875,17 +2875,6 @@
       "consolidation_len": 8
     },
     {
-      "code": "ANDE",
-      "name": "Andersons Inc",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 0,
-      "breakout_pct": 0.93,
-      "event_date": "2026-12-31",
-      "consolidation_len": 8
-    },
-    {
       "code": "APA",
       "name": "APA Corporation",
       "primary_case": "A",
@@ -3060,6 +3049,17 @@
       "breakout_pct": 1.09,
       "event_date": "2026-12-29",
       "consolidation_len": 5
+    },
+    {
+      "code": "CHRW",
+      "name": "C.H. Robinson",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.62,
+      "event_date": "2026-12-31",
+      "consolidation_len": 8
     },
     {
       "code": "CMCSA",
@@ -3238,6 +3238,17 @@
       "consolidation_len": 7
     },
     {
+      "code": "DDI",
+      "name": "DoubleDown Interactive Co Ltd ADR",
+      "primary_case": "A",
+      "primary_tf": "W",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.62,
+      "event_date": "2027-01-01",
+      "consolidation_len": 7
+    },
+    {
       "code": "DKNG",
       "name": "DraftKings Inc.",
       "primary_case": "A",
@@ -3258,6 +3269,17 @@
       "breakout_pct": 1.01,
       "event_date": "2026-12-28",
       "consolidation_len": 6
+    },
+    {
+      "code": "DMII",
+      "name": "Drugs Made In America Acquisition II Corp.",
+      "primary_case": "A",
+      "primary_tf": "M",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.58,
+      "event_date": "2026-12-31",
+      "consolidation_len": 12
     },
     {
       "code": "DMIIU",
@@ -3442,7 +3464,7 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 8.87,
+      "breakout_pct": 8.29,
       "event_date": "2026-12-31",
       "consolidation_len": 9
     },
@@ -3632,6 +3654,17 @@
       "breakout_pct": 1.49,
       "event_date": "2026-12-24",
       "consolidation_len": 5
+    },
+    {
+      "code": "HCM",
+      "name": "HUTCHMED (China) Ltd ADR",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 1.47,
+      "event_date": "2026-12-31",
+      "consolidation_len": 11
     },
     {
       "code": "HELE",
@@ -4013,10 +4046,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
-      "breakout_pct": 2.54,
-      "event_date": "2026-12-30",
-      "consolidation_len": 8
+      "age": 0,
+      "breakout_pct": 0.78,
+      "event_date": "2026-12-31",
+      "consolidation_len": 6
     },
     {
       "code": "NUE",
@@ -4028,17 +4061,6 @@
       "breakout_pct": 1.59,
       "event_date": "2026-12-29",
       "consolidation_len": 5
-    },
-    {
-      "code": "NYAX",
-      "name": "Nayax Ltd.",
-      "primary_case": "A",
-      "primary_tf": "D",
-      "tags": "",
-      "age": 4,
-      "breakout_pct": 1.73,
-      "event_date": "2026-12-23",
-      "consolidation_len": 10
     },
     {
       "code": "OKTA",
@@ -4289,7 +4311,7 @@
       "primary_tf": "M",
       "tags": "",
       "age": 0,
-      "breakout_pct": 0.58,
+      "breakout_pct": 0.54,
       "event_date": "2026-12-31",
       "consolidation_len": 4
     },
@@ -4393,6 +4415,17 @@
       "consolidation_len": 8
     },
     {
+      "code": "SLGL",
+      "name": "Sol-Gel Therapeutics Ltd",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 1.77,
+      "event_date": "2026-12-31",
+      "consolidation_len": 5
+    },
+    {
       "code": "SLM",
       "name": "SLM Corp",
       "primary_case": "A",
@@ -4443,7 +4476,7 @@
       "primary_tf": "M",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.05,
+      "breakout_pct": 1.04,
       "event_date": "2026-12-31",
       "consolidation_len": 3
     },
@@ -4574,10 +4607,10 @@
       "primary_case": "A",
       "primary_tf": "D",
       "tags": "",
-      "age": 1,
-      "breakout_pct": 0.79,
-      "event_date": "2026-12-30",
-      "consolidation_len": 60
+      "age": 0,
+      "breakout_pct": 1.16,
+      "event_date": "2026-12-31",
+      "consolidation_len": 9
     },
     {
       "code": "UPS",
@@ -4646,6 +4679,17 @@
       "consolidation_len": 4
     },
     {
+      "code": "VNOM",
+      "name": "Viper Energy Inc",
+      "primary_case": "A",
+      "primary_tf": "D",
+      "tags": "",
+      "age": 0,
+      "breakout_pct": 0.62,
+      "event_date": "2026-12-31",
+      "consolidation_len": 9
+    },
+    {
       "code": "VOD",
       "name": "Vodafone Group PLC ADR",
       "primary_case": "A",
@@ -4707,7 +4751,7 @@
       "primary_tf": "D",
       "tags": "",
       "age": 0,
-      "breakout_pct": 1.16,
+      "breakout_pct": 2.62,
       "event_date": "2026-12-31",
       "consolidation_len": 9
     },
